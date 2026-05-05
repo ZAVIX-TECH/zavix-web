@@ -100,7 +100,7 @@ const Contact = () => {
             >
               {[
                 { icon: Mail, title: "Email Us", detail: "hello@zavixtech.com" },
-                { icon: MapPin, title: "Location", detail: "Lagos, Nigeria — serving clients worldwide" },
+                { icon: MapPin, title: "Location", detail: "Nairobi, Kenya — serving clients worldwide" },
                 { icon: Clock, title: "Response Time", detail: "Within 24 hours on business days" },
               ].map((item) => (
                 <div key={item.title} className="flex gap-4">

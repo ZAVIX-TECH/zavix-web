@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Linkedin, Twitter, Github, Mail } from "lucide-react";
-import zavixLogo from "@/assets/zavix-logo.jpeg";
+import ZavixLogo from "./ZavixLogo";
 
 const Footer = () => {
   return (
@@ -9,13 +9,22 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-10">
           {/* Brand */}
           <div className="space-y-5">
-            <img src={zavixLogo} alt="Zavix Technologies" className="h-9 w-auto rounded bg-primary-foreground/90 p-1" />
+            <ZavixLogo />
             <p className="text-primary-foreground/60 text-[13.5px] leading-[1.75] max-w-[260px]">
               Engineering excellence for startups & enterprises. Custom software, SaaS products, and digital transformation.
             </p>
             <div className="flex gap-2.5">
-              {[Linkedin, Twitter, Github].map((Icon, i) => (
-                <a key={i} href="#" className="p-2.5 rounded-lg bg-primary-foreground/8 hover:bg-primary-foreground/15 transition-colors">
+              {[
+                { Icon: Linkedin, href: "https://www.linkedin.com/company/zavix-technologies" },
+                { Icon: Github, href: "https://github.com/orgs/ZAVIX-TECH" },
+              ].map(({ Icon, href }) => (
+                <a
+                  key={href}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-2.5 rounded-lg bg-primary-foreground/8 hover:bg-primary-foreground/15 transition-colors"
+                >
                   <Icon size={15} strokeWidth={1.8} />
                 </a>
               ))}
@@ -55,7 +64,7 @@ const Footer = () => {
               <a href="mailto:hello@zavixtech.com" className="flex items-center gap-2.5 hover:text-primary-foreground transition-colors">
                 <Mail size={14} strokeWidth={1.8} /> hello@zavixtech.com
               </a>
-              <p>Lagos, Nigeria</p>
+              <p>Nairobi, Kenya</p>
               <p>Available worldwide — remote-first team</p>
             </div>
           </div>

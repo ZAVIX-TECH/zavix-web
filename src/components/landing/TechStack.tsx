@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 const techs = [
   "React", "Next.js", "TypeScript", "Node.js", "Python",
   "PostgreSQL", "AWS", "Docker", "Kubernetes", "Redis",
-  "GraphQL", "React Native", "Tailwind CSS", "Firebase",
+  "GraphQL", "React Native", "Tailwind CSS", "Firebase", "Go"
 ];
 
 const TechStack = () => {

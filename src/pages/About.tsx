@@ -1,4 +1,4 @@
-import { Target, Eye, Heart, Lightbulb, Linkedin } from "lucide-react";
+import { Target, Eye, Heart, Lightbulb } from "lucide-react";
 import { motion } from "framer-motion";
 import PageTransition from "@/components/PageTransition";
 
@@ -10,10 +10,9 @@ const values = [
 ];
 
 const team = [
-  { name: "Chidi Okafor", role: "Founder & CEO", initials: "CO" },
-  { name: "Amara Nwosu", role: "Head of Engineering", initials: "AN" },
-  { name: "David Kim", role: "Lead Designer", initials: "DK" },
-  { name: "Fatima Al-Hassan", role: "Product Manager", initials: "FA" },
+  { name: "Boniface Mbogho", role: "Founder & CEO", initials: "BO" },
+  { name: "Warambua Mwanyagha", role: "Co-Founder & CTO", initials: "WM" },
+  
 ];
 
 const About = () => {
@@ -34,7 +33,7 @@ const About = () => {
           <div className="text-[15px] text-muted-foreground leading-[1.85] space-y-5">
             <p>Zavix Technologies was founded with a simple belief: great software should be accessible to every ambitious company, not just those with unlimited budgets.</p>
             <p>We combine deep technical expertise with a genuine commitment to partnership. Whether you're a startup shipping your first MVP or an enterprise modernizing legacy systems, we bring the same intensity and craftsmanship to every engagement.</p>
-            <p>Today, we serve clients across 12+ countries, building everything from consumer-facing mobile apps to complex enterprise platforms.</p>
+            <p>Today, we serve clients across different countries, building everything from consumer-facing mobile apps to complex enterprise platforms.</p>
           </div>
         </div>
       </section>
@@ -82,7 +81,7 @@ const About = () => {
                 <h3 className="font-display font-semibold text-[14.5px] text-foreground tracking-[-0.01em]">{member.name}</h3>
                 <p className="text-[12.5px] text-muted-foreground mt-1.5">{member.role}</p>
                 <a href="#" className="inline-block mt-4 text-primary hover:text-accent transition-colors">
-                  <Linkedin size={16} strokeWidth={1.8} />
+                  
                 </a>
               </motion.div>
             ))}

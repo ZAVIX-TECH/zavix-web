@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Play } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 
@@ -55,8 +55,12 @@ const HeroSection = () => {
               </Button>
             </Link>
             <Link to="/work">
-              <Button size="lg" variant="outline" className="border-primary-foreground/15 text-primary-foreground/80 hover:bg-primary-foreground/8 h-[52px] px-8 text-[14px] tracking-wide rounded-lg">
-                <Play className="mr-2.5" size={15} /> View Our Work
+              <Button
+                size="lg"
+                variant="outline"
+                className="border-white/30 text-white bg-white/10 hover:bg-white/20 hover:text-white h-[52px] px-8 text-[14px] tracking-wide rounded-lg"
+              >
+                View Our Work
               </Button>
             </Link>
           </motion.div>
@@ -69,9 +73,9 @@ const HeroSection = () => {
             className="mt-20 pt-10 border-t border-primary-foreground/10 flex flex-wrap gap-10 sm:gap-16"
           >
             {[
-              { value: "50+", label: "Projects Delivered" },
+              { value: "9+", label: "Projects Delivered" },
               { value: "98%", label: "Client Satisfaction" },
-              { value: "12+", label: "Countries Served" },
+              { value: "2+", label: "Countries Served" },
             ].map((stat) => (
               <div key={stat.label}>
                 <div className="text-[1.75rem] sm:text-[2rem] font-display font-bold text-accent tracking-tight">{stat.value}</div>

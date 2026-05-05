@@ -3,34 +3,6 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 
-import projectFinflow from "@/assets/project-finflow.jpg";
-import projectMedconnect from "@/assets/project-medconnect.jpg";
-import projectLogitrack from "@/assets/project-logitrack.jpg";
-
-const projects = [
-  {
-    title: "FinFlow Dashboard",
-    category: "SaaS",
-    description: "Real-time financial analytics platform processing 2M+ transactions daily for a fintech startup.",
-    tags: ["React", "Node.js", "PostgreSQL", "AWS"],
-    image: projectFinflow,
-  },
-  {
-    title: "MedConnect Mobile",
-    category: "Mobile",
-    description: "HIPAA-compliant telemedicine app connecting 10,000+ patients with healthcare providers.",
-    tags: ["React Native", "Firebase", "WebRTC"],
-    image: projectMedconnect,
-  },
-  {
-    title: "LogiTrack Enterprise",
-    category: "Web",
-    description: "Fleet management system reducing operational costs by 35% for a logistics company.",
-    tags: ["Next.js", "Python", "Redis", "GCP"],
-    image: projectLogitrack,
-  },
-];
-
 const FeaturedProjects = () => {
   return (
     <section className="py-28 lg:py-32 bg-gradient-surface">
@@ -49,38 +21,16 @@ const FeaturedProjects = () => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-6">
-          {projects.map((project, i) => (
-            <motion.div
-              key={project.title}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: i * 0.08 }}
-              className="group rounded-xl overflow-hidden bg-card border border-border shadow-card hover:shadow-elevated transition-all duration-300"
-            >
-              <div className="h-48 overflow-hidden">
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-              </div>
-              <div className="p-6 lg:p-7">
-                <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-accent">{project.category}</span>
-                <h3 className="mt-2.5 font-display font-semibold text-[16px] text-foreground tracking-[-0.01em]">{project.title}</h3>
-                <p className="mt-2.5 text-[13.5px] text-muted-foreground leading-[1.7]">{project.description}</p>
-                <div className="mt-5 flex flex-wrap gap-1.5">
-                  {project.tags.map((tag) => (
-                    <span key={tag} className="px-2.5 py-1 text-[11px] rounded-full bg-secondary text-secondary-foreground font-medium tracking-wide">
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </motion.div>
-          ))}
-        </div>
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.3 }}
+          className="py-16 px-8 rounded-xl bg-card border border-border shadow-card text-center"
+        >
+          <p className="font-display font-semibold text-[15px] text-foreground mb-2 tracking-[-0.01em]">Projects coming soon</p>
+          <p className="text-[13px] text-muted-foreground leading-[1.7]">We're currently heads-down on some exciting work. Check back soon to see what we've been building.</p>
+        </motion.div>
 
         <div className="mt-10 text-center sm:hidden">
           <Link to="/work">

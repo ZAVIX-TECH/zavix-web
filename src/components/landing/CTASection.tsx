@@ -28,7 +28,11 @@ const CTASection = () => {
                 </Button>
               </Link>
               <Link to="/services">
-                <Button size="lg" variant="outline" className="border-primary-foreground/15 text-primary-foreground/80 hover:bg-primary-foreground/8 h-[52px] px-8 text-[14px] tracking-wide rounded-lg">
+                <Button
+                  size="lg"
+                  variant="outline"
+                  className="border-white/30 text-white bg-white/10 hover:bg-white/20 hover:text-white h-[52px] px-8 text-[14px] tracking-wide rounded-lg"
+                >
                   Explore Services
                 </Button>
               </Link>

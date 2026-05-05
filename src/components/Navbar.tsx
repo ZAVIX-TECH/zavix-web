@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import zavixLogo from "@/assets/zavix-logo.jpeg";
+import ZavixLogo from "@/components/ZavixLogo";
 
 const navLinks = [
   { label: "Home", path: "/" },
@@ -27,8 +27,8 @@ const Navbar = () => {
   return (
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-background/95 backdrop-blur-xl border-b border-border ${scrolled ? "shadow-card" : ""}`}>
       <div className="container flex items-center justify-between h-[72px]">
-        <Link to="/" className="flex items-center gap-2.5">
-          <img src={zavixLogo} alt="Zavix Technologies" className="h-9 w-auto" />
+        <Link to="/" className="flex items-center">
+          <ZavixLogo className="h-9 w-auto" />
         </Link>
 
         {/* Desktop nav */}

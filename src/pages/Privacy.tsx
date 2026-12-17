@@ -60,7 +60,7 @@ const Privacy = () => {
 
               <div>
                 <h2 className="text-[1.1rem] font-display font-bold text-foreground tracking-[-0.01em] mb-3">7. Your Rights</h2>
-                <p>You have the right to request access to, correction of, or deletion of your personal data that we hold. To exercise these rights, contact us at <a href="mailto:hello@zavixtech.com" className="text-primary hover:underline">hello@zavixtech.com</a>. We will respond within a reasonable timeframe.</p>
+                <p>You have the right to request access to, correction of, or deletion of your personal data that we hold. To exercise these rights, contact us at <a href="mailto:hello@zavixtechnologies.com" className="text-primary hover:underline">hello@zavixtechnologies.com</a>. We will respond within a reasonable timeframe.</p>
               </div>
 
               <div>
@@ -80,7 +80,7 @@ const Privacy = () => {
 
               <div>
                 <h2 className="text-[1.1rem] font-display font-bold text-foreground tracking-[-0.01em] mb-3">11. Contact</h2>
-                <p>If you have any questions about this Privacy Policy, please reach out at <a href="mailto:hello@zavixtech.com" className="text-primary hover:underline">hello@zavixtech.com</a>.</p>
+                <p>If you have any questions about this Privacy Policy, please reach out at <a href="mailto:hello@zavixtechnologies.com" className="text-primary hover:underline">hello@zavixtechnologies.com</a>.</p>
               </div>
 
             </div>

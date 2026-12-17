@@ -1,13 +1,23 @@
+import { useState } from "react";
 import { MapPin, Briefcase, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import PageTransition from "@/components/PageTransition";
+import CVApplicationModal from "@/components/careers/CVApplicationModal";
 
 const jobs: { title: string; team: string; location: string; type: string }[] = [];
 
 const perks = ["Remote-first culture", "Flexible hours", "Team retreats"];
 
 const Careers = () => {
+  const [modalOpen, setModalOpen] = useState(false);
+  const [selectedRole, setSelectedRole] = useState("Software Engineer");
+
+  const openApplyModal = (roleTitle?: string) => {
+    setSelectedRole(roleTitle || "Software Engineer");
+    setModalOpen(true);
+  };
+
   return (
     <PageTransition>
       <div className="pt-[72px]">
@@ -43,6 +53,7 @@ const Careers = () => {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ delay: i * 0.06 }}
+                    onClick={() => openApplyModal(job.title)}
                     className="flex items-center justify-between p-6 lg:p-7 rounded-xl bg-card border border-border shadow-card hover:shadow-elevated transition-all cursor-pointer group"
                   >
                     <div>
@@ -72,12 +83,22 @@ const Careers = () => {
             <div className="mt-16 p-8 lg:p-10 rounded-xl bg-secondary/40 border border-border text-center">
               <h3 className="font-display font-semibold text-[15px] text-foreground mb-2.5 tracking-[-0.01em]">Don't see the right role?</h3>
               <p className="text-[13px] text-muted-foreground mb-5 leading-[1.7]">We're always looking for talented people. Drop us your CV and we'll keep you in mind.</p>
-              <Button className="bg-gradient-brand text-primary-foreground font-medium text-[13.5px] tracking-wide hover:opacity-90 transition-opacity rounded-lg px-6 h-10">
+              <Button
+                onClick={() => openApplyModal("General Engineering Inquiry")}
+                className="bg-gradient-brand text-primary-foreground font-medium text-[13.5px] tracking-wide hover:opacity-90 transition-opacity rounded-lg px-6 h-10"
+              >
                 Send Your CV
               </Button>
             </div>
           </div>
         </section>
+
+        {/* CV Application Modal */}
+        <CVApplicationModal
+          open={modalOpen}
+          onOpenChange={setModalOpen}
+          presetRole={selectedRole}
+        />
       </div>
     </PageTransition>
   );

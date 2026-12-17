@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Code2, Smartphone, Cloud, Plug, Users, ArrowRight, CheckCircle } from "lucide-react";
+import { Code2, Smartphone, Layers, Workflow, Compass, ArrowRight, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import PageTransition from "@/components/PageTransition";
@@ -16,17 +16,17 @@ const services = [
     features: ["iOS & Android native", "React Native cross-platform", "Offline-first architecture", "App Store optimization"],
   },
   {
-    icon: Cloud, title: "SaaS Development",
+    icon: Layers, title: "SaaS Development",
     desc: "End-to-end SaaS product development from concept to scale.",
     features: ["Multi-tenant architecture", "Subscription & billing systems", "Usage analytics", "CI/CD & DevOps"],
   },
   {
-    icon: Plug, title: "API & Integrations",
+    icon: Workflow, title: "API & Integrations",
     desc: "Robust APIs and seamless third-party integrations.",
     features: ["RESTful & GraphQL APIs", "Payment gateway integration", "CRM & ERP connectors", "Webhook orchestration"],
   },
   {
-    icon: Users, title: "Consulting",
+    icon: Compass, title: "Consulting",
     desc: "Strategic technical guidance to accelerate your roadmap.",
     features: ["Architecture reviews", "Tech stack selection", "Team augmentation", "Technical due diligence"],
   },
@@ -52,11 +52,11 @@ const Services = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.08 }}
-              className="grid md:grid-cols-2 gap-8 lg:gap-12 items-center p-8 lg:p-10 rounded-xl bg-card border border-border shadow-card"
+              className="grid md:grid-cols-2 gap-8 lg:gap-12 items-center p-8 lg:p-10 rounded-2xl bg-card border border-border shadow-card hover:shadow-elevated transition-all"
             >
               <div>
-                <div className="w-11 h-11 rounded-lg bg-gradient-brand flex items-center justify-center text-primary-foreground mb-5">
-                  <service.icon size={20} strokeWidth={1.8} />
+                <div className="mb-5 text-foreground w-fit">
+                  <service.icon size={28} strokeWidth={1.65} />
                 </div>
                 <h2 className="text-[1.35rem] font-display font-bold text-foreground tracking-[-0.015em]">{service.title}</h2>
                 <p className="mt-3 text-[14px] text-muted-foreground leading-[1.75]">{service.desc}</p>
@@ -64,7 +64,9 @@ const Services = () => {
               <ul className="space-y-3.5">
                 {service.features.map((f) => (
                   <li key={f} className="flex items-center gap-3 text-[13.5px] text-foreground">
-                    <CheckCircle className="text-accent shrink-0" size={15} strokeWidth={1.8} />
+                    <span className="w-5 h-5 rounded-full border border-border flex items-center justify-center shrink-0 text-foreground/80">
+                      <Check size={11} strokeWidth={2.25} />
+                    </span>
                     {f}
                   </li>
                 ))}
@@ -81,7 +83,7 @@ const Services = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {["Discovery & Strategy", "Design & Architecture", "Development & Testing", "Launch & Support"].map((step, i) => (
               <div key={step} className="text-center p-7 rounded-xl bg-card border border-border shadow-card">
-                <div className="w-10 h-10 rounded-full bg-gradient-brand text-primary-foreground flex items-center justify-center font-display font-bold text-[14px] mx-auto mb-5">
+                <div className="w-10 h-10 rounded-full border border-border text-foreground flex items-center justify-center font-display font-semibold text-[14px] mx-auto mb-5">
                   {i + 1}
                 </div>
                 <h3 className="font-display font-semibold text-[14.5px] text-foreground tracking-[-0.01em]">{step}</h3>

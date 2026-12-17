@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Linkedin, Twitter, Github, Mail } from "lucide-react";
+import { Linkedin, Github, Mail } from "lucide-react";
 import ZavixLogo from "./ZavixLogo";
 
 const Footer = () => {
@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-10">
           {/* Brand */}
           <div className="space-y-5">
-            <ZavixLogo />
+            <ZavixLogo className="h-10 w-auto" variant="dark" />
             <p className="text-primary-foreground/60 text-[13.5px] leading-[1.75] max-w-[260px]">
               Engineering excellence for startups & enterprises. Custom software, SaaS products, and digital transformation.
             </p>
@@ -51,6 +51,7 @@ const Footer = () => {
                 { label: "Careers", path: "/careers" },
                 { label: "Blog", path: "/blog" },
                 { label: "Contact", path: "/contact" },
+                { label: "Team Portal", path: "/admin" },
               ].map((l) => (
                 <li key={l.path}><Link to={l.path} className="hover:text-primary-foreground transition-colors">{l.label}</Link></li>
               ))}
@@ -61,8 +62,11 @@ const Footer = () => {
           <div>
             <h4 className="font-display font-semibold text-[13px] tracking-[0.06em] uppercase mb-5">Get in Touch</h4>
             <div className="space-y-3.5 text-[13.5px] text-primary-foreground/60">
-              <a href="mailto:hello@zavixtech.com" className="flex items-center gap-2.5 hover:text-primary-foreground transition-colors">
-                <Mail size={14} strokeWidth={1.8} /> hello@zavixtech.com
+              <a href="mailto:hello@zavixtechnologies.com" className="flex items-center gap-2.5 hover:text-primary-foreground transition-colors">
+                <Mail size={14} strokeWidth={1.8} /> hello@zavixtechnologies.com
+              </a>
+              <a href="mailto:support@zavixtechnologies.com" className="flex items-center gap-2.5 hover:text-primary-foreground transition-colors">
+                <Mail size={14} strokeWidth={1.8} /> support@zavixtechnologies.com
               </a>
               <p>Nairobi, Kenya</p>
               <p>Available worldwide — remote-first team</p>

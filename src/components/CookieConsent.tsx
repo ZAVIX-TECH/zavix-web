@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Cookie } from "lucide-react";
+import { ShieldCheck } from "lucide-react";
 
 const CookieConsent = () => {
   const [visible, setVisible] = useState(false);
@@ -33,8 +33,8 @@ const CookieConsent = () => {
           className="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-2rem)] max-w-xl"
         >
           <div className="rounded-xl bg-card border border-border shadow-elevated p-5 lg:p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
-            <div className="w-9 h-9 rounded-lg bg-gradient-brand flex items-center justify-center shrink-0">
-              <Cookie size={16} className="text-primary-foreground" />
+            <div className="shrink-0 text-foreground">
+              <ShieldCheck size={22} strokeWidth={1.65} />
             </div>
             <div className="flex-1 min-w-0">
               <p className="text-[13.5px] font-medium text-foreground tracking-[-0.01em]">We use cookies</p>

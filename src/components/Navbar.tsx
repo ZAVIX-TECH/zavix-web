@@ -28,7 +28,7 @@ const Navbar = () => {
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-background/95 backdrop-blur-xl border-b border-border ${scrolled ? "shadow-card" : ""}`}>
       <div className="container flex items-center justify-between h-[72px]">
         <Link to="/" className="flex items-center">
-          <ZavixLogo className="h-9 w-auto" />
+          <ZavixLogo className="h-10 w-auto" variant="light" />
         </Link>
 
         {/* Desktop nav */}

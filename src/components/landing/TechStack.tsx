@@ -6,7 +6,7 @@ const techs = [
   "GraphQL", "React Native", "Tailwind CSS", "Firebase", "Go"
 ];
 
-const TechStack = () => {
+const TechStack = () => { 
   return (
     <section className="py-24 lg:py-28 bg-gradient-surface">
       <div className="container">
@@ -29,8 +29,9 @@ const TechStack = () => {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.035 }}
-              className="px-5 py-2.5 rounded-full bg-card border border-border text-[13px] font-medium tracking-wide text-foreground shadow-card hover:shadow-elevated hover:-translate-y-0.5 transition-all duration-200"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-card border border-border text-[13px] font-medium tracking-wide text-foreground shadow-card hover:shadow-elevated hover:-translate-y-0.5 hover:border-accent/40 transition-all duration-200"
             >
+              <span className="w-1.5 h-1.5 rounded-full bg-accent/60" />
               {tech}
             </motion.span>
           ))}

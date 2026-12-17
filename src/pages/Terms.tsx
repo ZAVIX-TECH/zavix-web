@@ -67,7 +67,7 @@ const Terms = () => {
 
               <div>
                 <h2 className="text-[1.1rem] font-display font-bold text-foreground tracking-[-0.01em] mb-3">11. Contact</h2>
-                <p>For questions about these Terms, contact us at <a href="mailto:hello@zavixtech.com" className="text-primary hover:underline">hello@zavixtech.com</a>.</p>
+                <p>For questions about these Terms, contact us at <a href="mailto:hello@zavixtechnologies.com" className="text-primary hover:underline">hello@zavixtechnologies.com</a>.</p>
               </div>
 
             </div>

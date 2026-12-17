@@ -1,19 +1,25 @@
-<svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <circle cx="30" cy="30" r="28" stroke="url(#c)" stroke-width="3.5" fill="none"/>
-  <path d="M16 19h20L16 41h20" stroke="url(#z)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-  <path d="M8 38 Q30 10 52 22" stroke="url(#s)" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.6"/>
+<svg viewBox="0 0 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="c" x1="2" y1="2" x2="58" y2="58" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7eb8d4"/>
-      <stop offset="100%" stop-color="#5a9ab8"/>
-    </linearGradient>
-    <linearGradient id="z" x1="14" y1="19" x2="36" y2="41" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#a8d4e8"/>
-      <stop offset="100%" stop-color="#5a9ab8"/>
-    </linearGradient>
-    <linearGradient id="s" x1="8" y1="38" x2="52" y2="22" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7eb8d4"/>
-      <stop offset="100%" stop-color="#a8d4e8"/>
-    </linearGradient>
+    <clipPath id="tab-ring-clip">
+      <circle cx="35" cy="35" r="28.5" />
+    </clipPath>
   </defs>
+  <path
+    d="M 6 51 Q 30 21 64 27"
+    fill="none"
+    stroke="#9BC7DF"
+    stroke-width="3.6"
+    stroke-linecap="round"
+    opacity="0.65"
+    clip-path="url(#tab-ring-clip)"
+  />
+  <circle cx="35" cy="35" r="31" fill="none" stroke="#68A3C2" stroke-width="5.2" />
+  <path
+    d="M 21.5 22 H 48.5 L 21.5 48 H 48.5"
+    fill="none"
+    stroke="#68A3C2"
+    stroke-width="5.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
 </svg>

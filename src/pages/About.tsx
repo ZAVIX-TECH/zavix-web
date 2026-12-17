@@ -1,12 +1,12 @@
-import { Target, Eye, Heart, Lightbulb } from "lucide-react";
+import { BarChart3, Search, Gem, Sparkles } from "lucide-react";
 import { motion } from "framer-motion";
 import PageTransition from "@/components/PageTransition";
 
 const values = [
-  { icon: Target, title: "Outcome-Driven", desc: "We measure success by your business results, not lines of code." },
-  { icon: Eye, title: "Transparency", desc: "Open communication, honest timelines, no surprises." },
-  { icon: Heart, title: "Craftsmanship", desc: "We take pride in writing clean, maintainable, production-ready code." },
-  { icon: Lightbulb, title: "Innovation", desc: "We stay ahead of the curve so your product does too." },
+  { icon: BarChart3, title: "Outcome-Driven", desc: "We measure success by your business results, not lines of code." },
+  { icon: Search, title: "Transparency", desc: "Open communication, honest timelines, no surprises." },
+  { icon: Gem, title: "Craftsmanship", desc: "We take pride in writing clean, maintainable, production-ready code." },
+  { icon: Sparkles, title: "Innovation", desc: "We stay ahead of the curve so your product does too." },
 ];
 
 const team = [
@@ -50,9 +50,11 @@ const About = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.08 }}
-                className="p-7 rounded-xl bg-card border border-border shadow-card text-center"
+                className="p-7 rounded-xl bg-card border border-border shadow-card hover:shadow-elevated hover:-translate-y-0.5 transition-all duration-300 text-center"
               >
-                <v.icon className="mx-auto text-accent mb-5" size={24} strokeWidth={1.8} />
+                <div className="flex items-center justify-center text-foreground mx-auto mb-5">
+                  <v.icon size={26} strokeWidth={1.65} />
+                </div>
                 <h3 className="font-display font-semibold text-[15px] text-foreground mb-2 tracking-[-0.01em]">{v.title}</h3>
                 <p className="text-[13px] text-muted-foreground leading-[1.7]">{v.desc}</p>
               </motion.div>
@@ -75,7 +77,7 @@ const About = () => {
                 transition={{ delay: i * 0.08 }}
                 className="text-center p-7 rounded-xl bg-card border border-border shadow-card"
               >
-                <div className="w-[72px] h-[72px] mx-auto rounded-full bg-gradient-brand flex items-center justify-center text-primary-foreground font-display font-bold text-[18px] tracking-wide mb-5">
+                <div className="w-[72px] h-[72px] mx-auto rounded-full border border-border flex items-center justify-center text-foreground font-display font-semibold text-[18px] tracking-wide mb-5">
                   {member.initials}
                 </div>
                 <h3 className="font-display font-semibold text-[14.5px] text-foreground tracking-[-0.01em]">{member.name}</h3>

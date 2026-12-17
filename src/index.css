@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -45,8 +43,8 @@
     --gradient-hero: linear-gradient(160deg, hsl(210, 40%, 10%) 0%, hsl(200, 38%, 18%) 50%, hsl(198, 35%, 26%) 100%);
     --shadow-card: 0 1px 3px hsl(210 20% 20% / 0.04), 0 4px 12px hsl(210 20% 20% / 0.03);
     --shadow-elevated: 0 4px 12px hsl(210 20% 20% / 0.06), 0 12px 32px hsl(210 20% 20% / 0.05);
-    --font-display: 'Space Grotesk', sans-serif;
-    --font-body: 'Inter', sans-serif;
+    --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    --font-body: 'Inter', system-ui, -apple-system, sans-serif;
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -93,12 +91,20 @@
   * {
     @apply border-border;
   }
+  html, body {
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
   body {
     @apply bg-background text-foreground;
-    font-family: var(--font-body);
   }
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
+  }
+  button, input, textarea, select {
+    font-family: inherit;
   }
 }
 

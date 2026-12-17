@@ -1,11 +1,11 @@
-import { Shield, Zap, TrendingUp, HeartHandshake } from "lucide-react";
+import { ShieldCheck, Gauge, Cpu, Handshake } from "lucide-react";
 import { motion } from "framer-motion";
 
 const differentiators = [
-  { icon: Zap, title: "Speed to Market", desc: "Agile sprints and rapid prototyping get your product live faster without cutting corners." },
-  { icon: Shield, title: "Enterprise-Grade Quality", desc: "Production-ready code with testing, security, and CI/CD baked in from day one." },
-  { icon: TrendingUp, title: "Scalable Architecture", desc: "Systems designed to grow with you — from your first 100 users to your first million." },
-  { icon: HeartHandshake, title: "True Partnership", desc: "We don't just write code. We become an extension of your team and share your mission." },
+  { icon: Gauge, title: "Speed to Market", desc: "Agile sprints and rapid prototyping get your product live faster without cutting corners." },
+  { icon: ShieldCheck, title: "Enterprise-Grade Quality", desc: "Production-ready code with testing, security, and CI/CD baked in from day one." },
+  { icon: Cpu, title: "Scalable Architecture", desc: "Systems designed to grow with you — from your first 100 users to your first million." },
+  { icon: Handshake, title: "True Partnership", desc: "We don't just write code. We become an extension of your team and share your mission." },
 ];
 
 const WhyZavix = () => {
@@ -31,9 +31,11 @@ const WhyZavix = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: i * 0.08 }}
-                className="p-6 rounded-xl bg-secondary/40 border border-border"
+                className="p-6 rounded-xl bg-card border border-border shadow-card hover:shadow-elevated hover:-translate-y-0.5 transition-all duration-300"
               >
-                <d.icon className="text-accent mb-4" size={22} strokeWidth={1.8} />
+                <div className="text-foreground mb-4 w-fit">
+                  <d.icon size={24} strokeWidth={1.65} />
+                </div>
                 <h3 className="font-display font-semibold text-[15px] text-foreground mb-2 tracking-[-0.01em]">{d.title}</h3>
                 <p className="text-[13px] text-muted-foreground leading-[1.7]">{d.desc}</p>
               </motion.div>

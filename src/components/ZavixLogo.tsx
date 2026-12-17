@@ -1,78 +1,106 @@
-const ZavixLogo = ({ className = "" }: { className?: string }) => (
-  <svg
-    viewBox="0 0 220 60"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-    className={className}
-    aria-label="Zavix Technologies"
-  >
-    {/* Circle */}
-    <circle cx="30" cy="30" r="28" stroke="url(#circleGrad)" strokeWidth="3.5" fill="none" />
+interface ZavixLogoProps {
+  className?: string;
+  markOnly?: boolean;
+  variant?: "light" | "dark";
+}
 
-    {/* Z shape */}
-    <path
-      d="M16 19h20L16 41h20"
-      stroke="url(#zGrad)"
-      strokeWidth="3.8"
-      strokeLinecap="round"
-      strokeLinejoin="round"
+const ZavixLogo = ({ className = "", markOnly = false, variant = "light" }: ZavixLogoProps) => {
+  const ringColor = variant === "dark" ? "#7BB8D8" : "#68A3C2";
+  const arcColor = variant === "dark" ? "#A7D3EA" : "#9BC7DF";
+  const titleColor = variant === "dark" ? "#FFFFFF" : "#1B2632";
+  const subtitleColor = variant === "dark" ? "rgba(255, 255, 255, 0.68)" : "#8D96A3";
+
+  const emblem = (
+    <g>
+      {/* Subtle orbital swoosh arc clipped inside the ring */}
+      <defs>
+        <clipPath id={`zavix-ring-clip-${variant}`}>
+          <circle cx="35" cy="35" r="27" />
+        </clipPath>
+      </defs>
+
+      <path
+        d="M 8 50 Q 30 22 62 28"
+        fill="none"
+        stroke={arcColor}
+        strokeWidth="3.2"
+        strokeLinecap="round"
+        opacity={variant === "dark" ? "0.48" : "0.65"}
+        clipPath={`url(#zavix-ring-clip-${variant})`}
+      />
+
+      {/* Outer circular ring */}
+      <circle
+        cx="35"
+        cy="35"
+        r="29"
+        fill="none"
+        stroke={ringColor}
+        strokeWidth="4.2"
+      />
+
+      {/* Geometric Z mark */}
+      <path
+        d="M 22.5 22.5 H 47.5 L 22.5 47.5 H 47.5"
+        fill="none"
+        stroke={ringColor}
+        strokeWidth="4.2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </g>
+  );
+
+  if (markOnly) {
+    return (
+      <svg
+        viewBox="0 0 70 70"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        className={className}
+        aria-label="Zavix Technologies"
+      >
+        {emblem}
+      </svg>
+    );
+  }
+
+  return (
+    <svg
+      viewBox="0 0 226 70"
       fill="none"
-    />
-
-    {/* Swoosh */}
-    <path
-      d="M8 38 Q30 10 52 22"
-      stroke="url(#swooshGrad)"
-      strokeWidth="2.5"
-      strokeLinecap="round"
-      fill="none"
-      opacity="0.6"
-    />
-
-    {/* ZAVIX wordmark */}
-    <text
-      x="70"
-      y="35"
-      fontFamily="'Inter', 'Helvetica Neue', sans-serif"
-      fontWeight="700"
-      fontSize="22"
-      letterSpacing="2"
-      fill="currentColor"
-      className="text-foreground"
+      xmlns="http://www.w3.org/2000/svg"
+      className={className}
+      aria-label="Zavix Technologies"
     >
-      ZAVIX
-    </text>
+      {emblem}
 
-    {/* TECHNOLOGIES */}
-    <text
-      x="71"
-      y="49"
-      fontFamily="'Inter', 'Helvetica Neue', sans-serif"
-      fontWeight="500"
-      fontSize="9.5"
-      letterSpacing="3.5"
-      fill="currentColor"
-      className="text-muted-foreground"
-      opacity="0.7"
-    >
-      TECHNOLOGIES
-    </text>
+      {/* Wordmark */}
+      <text
+        x="79"
+        y="39"
+        fill={titleColor}
+        fontFamily="'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif"
+        fontSize="26"
+        fontWeight="700"
+        letterSpacing="2.2"
+      >
+        ZAVIX
+      </text>
 
-    <defs>
-      <linearGradient id="circleGrad" x1="2" y1="2" x2="58" y2="58" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stopColor="#7eb8d4" />
-        <stop offset="100%" stopColor="#5a9ab8" />
-      </linearGradient>
-      <linearGradient id="zGrad" x1="14" y1="19" x2="36" y2="41" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stopColor="#a8d4e8" />
-        <stop offset="100%" stopColor="#5a9ab8" />
-      </linearGradient>
-      <linearGradient id="swooshGrad" x1="8" y1="38" x2="52" y2="22" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stopColor="#7eb8d4" />
-        <stop offset="100%" stopColor="#a8d4e8" />
-      </linearGradient>
-    </defs>
-  </svg>
-);
+      <text
+        x="80.5"
+        y="55"
+        fill={subtitleColor}
+        fontFamily="'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif"
+        fontSize="9.8"
+        fontWeight="500"
+        letterSpacing="3.4"
+      >
+        TECHNOLOGIES
+      </text>
+    </svg>
+  );
+};
 
 export default ZavixLogo;
